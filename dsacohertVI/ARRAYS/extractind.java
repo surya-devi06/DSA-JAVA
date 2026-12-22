@@ -7,16 +7,16 @@ public class extractind {
     }
 
     public static ArrayList<String> extract(String s) {
-        ArrayList <String> result = new ArrayList<>();
-        StringBuilder nums = new StringBuilder();
+        ArrayList <String> result = new ArrayList<>(); //store extract integers as a string
+        StringBuilder nums = new StringBuilder(); //Extract the Integers from the given String
 
-        for (char ch : s.toCharArray()) {
-            if (Character.isDigit(ch)) {
+        for (char ch : s.toCharArray()) { //iterate the array
+            if (Character.isDigit(ch)) { //only store the integer in the stringBuilder
                 nums.append(ch);
             } else {
-                if (nums.length() > 0) {
-                    result.add(nums.toString());
-                    nums.setLength(0);
+                if (nums.length() > 0) { //check the temperory Strinbuilder length
+                    result.add(nums.toString()); //update the res
+                    nums.setLength(0); //reset the temperory stringbuilder length
                 }
             }
         }
